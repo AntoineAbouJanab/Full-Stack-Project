@@ -1,6 +1,6 @@
 # Campus Guide Movie Explorer
 
-## Student Name
+## My Name
 
 Antoine Abou Janab
 
@@ -63,9 +63,9 @@ Validation messages appear while the user types. The submit button stays disable
 - ChatGPT for help building different parts of the project, debugging, cleanup, and README drafting.
 - Browser developer tools for checking layout and responsiveness.
 - Node.js syntax checks, including `node --check js/app.js`.
-- PowerShell terminal commands for checking files and local links.
 
-ChatGPT was used as an assistant during development, but it was not used to generate the whole project in one prompt. The project was built and revised step by step.
+
+ChatGPT was used as an assistant during development, but the project was built and revised step by step.
 
 ### Prompts Used
 
