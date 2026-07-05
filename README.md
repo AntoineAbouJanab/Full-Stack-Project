@@ -29,6 +29,20 @@ The website includes:
 
 The project does not use React, Next.js, TypeScript, jQuery, or any build tool.
 
+## Screenshots
+
+### Desktop View
+
+![Desktop view of Campus Guide Movie Explorer](screenshots/desktop.png)
+
+### Tablet View
+
+![Tablet view of Campus Guide Movie Explorer](screenshots/tablet.png)
+
+### Mobile View
+
+![Mobile view of Campus Guide Movie Explorer](screenshots/mobile.png)
+
 ## Custom Requirement
 
 My custom front-end requirement is a contact form with styled inputs and real-time validation.
