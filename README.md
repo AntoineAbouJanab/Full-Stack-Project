@@ -99,6 +99,10 @@ This project is deployed with Vercel so the TMDB token can stay private in an en
 2. Import the GitHub repository into Vercel.
 3. In Vercel project settings, add an environment variable:
    - Name: `TMDB_READ_ACCESS_TOKEN`
-   - Value: your TMDB read access token
+   - Value: my TMDB read access token
 4. Deploy the project.
-5. Open the deployed URL and test the Discover page movie search.
+5. Opened the deployed URL and tested the Discover page movie search.
+
+## Live Demo
+
+https://full-stack-project-zeta-three.vercel.app/index.html
